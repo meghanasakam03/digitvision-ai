@@ -1,6 +1,14 @@
 
 # 🔢 DigitVision AI
 
+
+## 🌐 Live Application
+
+[![Streamlit App](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ai-digitvision.streamlit.app/)
+
+Try the application online without installing any software.
+
+
 ### Intelligent Handwritten Digit Recognition
 
 DigitVision AI is an end-to-end machine learning project
