@@ -33,6 +33,7 @@ interface for real-time predictions.
 - Cached machine learning model
 
 
+
 ## 📸 Application Screenshots
 
 ### 1. Application Interface
@@ -40,14 +41,15 @@ interface for real-time predictions.
 The interactive Streamlit dashboard provides a simple
 and user-friendly interface for handwritten digit recognition.
 
-![Application Interface](screenshots/app_interface.png)
+![Application Interface](Screenshots/app_interface.png)
 
 ### 2. Handwritten Digit Prediction
 
 The application displays the original image, preprocessed
 image and predicted digit using the trained SGD Classifier.
 
-![Prediction Result](screenshots/prediction_result.png)
+![Prediction Result](Screenshots/prediction_result.png)
+
 
 
 ## 🛠️ Technologies Used
